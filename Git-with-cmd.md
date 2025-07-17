@@ -1,29 +1,29 @@
 Git with cmd from local folder
 
 ***
-> go to local folder
+go to local folder
 cd folder_url
 
-> Initialize Git
+Initialize Git
 git init
 
-> Add remote origin (replace YOUR_USERNAME and REPO_NAME)
+Add remote origin (replace YOUR_USERNAME and REPO_NAME)
 git remote add origin https://github.com/YOUR_USERNAME/REPO_NAME.git
 
-> fix issue "fatal: cannot use\gitignore_global.txt as an exclude file"
+fix issue "fatal: cannot use\gitignore_global.txt as an exclude file"
 git config --global --unset core.excludesfile
 
-> list files
+list files
 git add .
 
-> Configure Github account
+Configure Github account
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 
-> Commit
+Commit
 git commit -m "Initial commit"
 
-> Push to GitHub
+Push to GitHub
 git branch -M main
 git push -u origin main
 
