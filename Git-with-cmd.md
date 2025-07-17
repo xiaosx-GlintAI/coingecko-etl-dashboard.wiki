@@ -1,5 +1,7 @@
-1. Git with cmd from local folder
-# go to local folder
+Git with cmd from local folder
+
+***
+#  go to local folder
 cd folder_url
 
 # Initialize Git
@@ -29,3 +31,4 @@ Notes:
 The following 2 lines will pop up, enter user's name and Github Personal Access Token (PAT)
 Username for 'https://github.com':
 Password for 'https://xiaosx-GlintAI@github.com': Paste classic token (not shown after pasting, directly press Enter)
+***
